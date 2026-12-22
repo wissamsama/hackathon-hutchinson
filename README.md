@@ -21,6 +21,11 @@ Chaque résultat devient une décision **conforme / à vérifier / anomalie**, a
 - le **Superviseur** (team leader), pour toute la cellule, avec des alertes qui restent affichées jusqu'à leur traitement ;
 - l'**AI Leader**, pour piloter le cycle de vie des modèles sur Databricks : jeux de données versionnés, entraînements, registre, déploiement, surveillance, réentraînement.
 
+<p align="center">
+  <img src="docs/media/argos-operator.gif" width="85%" alt="Écran Opérateur d'ARGOS : alerte lunettes absentes, trois écarts classés, team leader prévenu">
+</p>
+<p align="center"><sub>Écran Opérateur : alerte EPI en deux secondes, écarts classés (sécurité d'abord), team leader prévenu. Extrait du film de pitch de l'équipe ; l'opérateur et la pièce sont des illustrations, visage flouté.</sub></p>
+
 ---
 
 ## Sommaire
